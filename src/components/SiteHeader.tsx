@@ -11,6 +11,7 @@ const links = [
   { href: "/#support", label: "Support" },
   { href: "/#merch", label: "Merch" },
   { href: "/library", label: "My Crate" },
+  { href: "/health", label: "4 Health" },
 ];
 
 export function SiteHeader() {

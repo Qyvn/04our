@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
 import { Anton, Space_Grotesk, Space_Mono } from "next/font/google";
-import { PurchasesProvider } from "@/components/PurchasesProvider";
-import { SiteHeader } from "@/components/SiteHeader";
-import { SiteFooter } from "@/components/SiteFooter";
 import "./globals.css";
 
 const display = Anton({
@@ -29,6 +26,8 @@ export const metadata: Metadata = {
     "04OUR, Durban. Every release with a 30-second cassette-deck preview, official videos, the full discography, merch and patron support.",
 };
 
+/** Root shell only. The 04OUR music site lives in the (site) route group with its own
+ *  header/footer/player; /health (4 HEALTH) has a completely separate layout. */
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -36,15 +35,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${display.variable} ${ui.variable} ${mono.variable} font-ui antialiased`}
-      >
-        <PurchasesProvider>
-          <SiteHeader />
-          {children}
-          <SiteFooter />
-        </PurchasesProvider>
-      </body>
+      <body className={`${display.variable} ${ui.variable} ${mono.variable} font-ui antialiased`}>{children}</body>
     </html>
   );
 }

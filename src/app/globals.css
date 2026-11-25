@@ -304,3 +304,14 @@ section[id] { scroll-margin-top: 62px; }
 @media (max-width: 420px) { .mini-buy { padding: 8px 8px; font-size: 10px; } }
 .disco-li .buy-go, .track-li .buy-go { background: transparent; color: var(--bone); }
 .disco-li .buy-go:hover, .track-li .buy-go:hover { background: var(--signal); }
+
+/* ---------- entry to 4 Health (separate sub-site) ---------- */
+.health-strip-band { padding: 64px 0 0; }
+.health-strip { display: flex; align-items: center; gap: 20px; padding: 20px; border: 2px solid var(--line-d); text-decoration: none; transition: border-color .12s, background .12s; }
+.health-strip:hover { border-color: var(--bone); background: var(--smoke); }
+.health-strip img { flex: none; border-radius: 14px; }
+.health-strip span { display: grid; gap: 6px; min-width: 0; }
+.health-strip small { font: 700 11px/1.2 var(--font-mono), monospace; letter-spacing: .2em; text-transform: uppercase; color: var(--ash); }
+.health-strip strong { font: 400 34px/1 var(--font-display), Impact, sans-serif; text-transform: uppercase; }
+.health-strip em { font-style: normal; color: var(--ash); font-size: 15px; }
+.health-strip b { margin-left: auto; font-size: 28px; flex: none; }
