@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Hero } from "@/components/Hero";
 import { ListenSection } from "@/components/ListenSection";
 import { VideosSection } from "@/components/VideosSection";
@@ -17,6 +18,20 @@ export default function HomePage() {
       <MusicShop />
       <SupportStrip />
       <MerchShelf />
+      <section className="band-ink health-strip-band" aria-labelledby="h4-strip">
+        <div className="wrap">
+          <Link href="/health" className="health-strip">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={withBase("/4health/mark-light.svg")} alt="" width={64} height={64} />
+            <span>
+              <small>Also from Anele · Physiotherapy</small>
+              <strong id="h4-strip">4 Health</strong>
+              <em>Physiotherapy education by Anele Ngubane: mobility, rehab and injury prevention.</em>
+            </span>
+            <b aria-hidden>→</b>
+          </Link>
+        </div>
+      </section>
       <section id="about" className="band-ink">
         <div className="wrap about-grid">
           <div>
