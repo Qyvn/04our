@@ -17,7 +17,7 @@ export default function HealthBook() {
           </p>
         </div>
       </section>
-      <section className="h4-section h4-section-tight">
+      <section className="h4-section h4-tint">
         <div className="h4-wrap h4-book">
           <EnquiryForm />
           <aside className="h4-book-aside">

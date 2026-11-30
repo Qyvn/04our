@@ -305,7 +305,7 @@ section[id] { scroll-margin-top: 62px; }
 .disco-li .buy-go, .track-li .buy-go { background: transparent; color: var(--bone); }
 .disco-li .buy-go:hover, .track-li .buy-go:hover { background: var(--signal); }
 
-/* ---------- entry to 4 Health (separate sub-site) ---------- */
+/* ---------- entry to the 4 Health section ---------- */
 .health-strip-band { padding: 64px 0 0; }
 .health-strip { display: flex; align-items: center; gap: 20px; padding: 20px; border: 2px solid var(--line-d); text-decoration: none; transition: border-color .12s, background .12s; }
 .health-strip:hover { border-color: var(--bone); background: var(--smoke); }

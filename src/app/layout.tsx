@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     "04OUR, Durban. Every release with a 30-second cassette-deck preview, official videos, the full discography, merch and patron support.",
 };
 
-/** Root shell only. The 04OUR music site lives in the (site) route group with its own
- *  header/footer/player; /health (4 HEALTH) has a completely separate layout. */
+/** Root shell only. The whole 04OUR site, including the 4 HEALTH section at /health, lives in the
+ *  (site) route group and shares its header, nav, footer and player. */
 export default function RootLayout({
   children,
 }: Readonly<{
