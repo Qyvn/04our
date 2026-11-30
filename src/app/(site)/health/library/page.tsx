@@ -58,7 +58,7 @@ export default function HealthLibrary() {
               <h2 className="h4-h2">Unlock the full library</h2>
               <p className="h4-sub">Memberships open later. Pricing to be confirmed.</p>
             </div>
-            <Link href="/health/membership" className="h4-btn h4-btn-blue">
+            <Link href="/health/membership" className="btn btn-red">
               See membership
             </Link>
           </div>

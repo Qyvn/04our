@@ -19,7 +19,7 @@ export function EnquiryForm() {
           This form is a preview while bookings are being set up, so nothing left this page. Online bookings and a
           contact address will be added here soon.
         </p>
-        <button type="button" className="h4-btn h4-btn-line" onClick={() => setSent(false)}>
+        <button type="button" className="btn btn-line" onClick={() => setSent(false)}>
           Back to the form
         </button>
       </div>
@@ -66,7 +66,7 @@ export function EnquiryForm() {
         <span>I understand this is a general enquiry, not a medical consultation.</span>
       </label>
       <div className="h4-form-actions">
-        <button type="submit" className="h4-btn h4-btn-blue">
+        <button type="submit" className="btn btn-red">
           Send enquiry <small>(demo)</small>
         </button>
         <p className="h4-hint">Demo: submitting does not send anything yet.</p>

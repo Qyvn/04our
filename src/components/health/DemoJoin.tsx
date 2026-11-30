@@ -6,7 +6,7 @@ export function DemoJoin({ tier }: { tier: string }) {
   const [shown, setShown] = useState(false);
   return (
     <div className="h4-join">
-      <button type="button" className="h4-btn h4-btn-blue h4-btn-full" onClick={() => setShown(true)}>
+      <button type="button" className="btn btn-red h4-btn-full" onClick={() => setShown(true)}>
         Join {tier} <small>(demo)</small>
       </button>
       {shown ? (

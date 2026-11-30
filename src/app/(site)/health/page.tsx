@@ -21,10 +21,10 @@ export default function HealthHome() {
               : mobility, strength and rehab guidance you can follow at home, on the pitch or at your desk.
             </p>
             <div className="h4-actions">
-              <Link href="/health/library" className="h4-btn h4-btn-blue">
+              <Link href="/health/library" className="btn btn-red">
                 Explore the library
               </Link>
-              <Link href="/health/book" className="h4-btn h4-btn-line">
+              <Link href="/health/book" className="btn btn-line">
                 Book or enquire
               </Link>
             </div>
@@ -118,7 +118,7 @@ export default function HealthHome() {
               </h2>
               <p className="h4-sub">Pricing to be confirmed. Sign-up and payments open later.</p>
             </div>
-            <Link href="/health/membership" className="h4-btn h4-btn-blue">
+            <Link href="/health/membership" className="btn btn-red">
               See membership
             </Link>
           </div>
