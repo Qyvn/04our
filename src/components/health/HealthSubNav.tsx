@@ -6,7 +6,7 @@ import { withBase } from "@/lib/paths";
 import { PRACTICE } from "@/data/health";
 
 const NAV = [
-  { href: "/health", label: "Home" },
+  { href: "/", label: "Home" },
   { href: "/health/library", label: "Video library" },
   { href: "/health/membership", label: "Membership" },
   { href: "/health/book", label: "Book" },
@@ -17,13 +17,13 @@ export function HealthSubNav() {
   const pathname = usePathname() || "";
   const isActive = (href: string) => {
     const p = pathname.replace(/\/$/, "");
-    return href === "/health" ? p.endsWith("/health") : p.endsWith(href);
+    return href === "/" ? p.endsWith("/health") || p === "" || p === (process.env.NEXT_PUBLIC_BASE_PATH || "") : p.endsWith(href);
   };
 
   return (
     <div className="h4-subnav">
       <div className="wrap h4-subnav-row">
-        <Link href="/health" className="h4-subnav-brand" aria-label="4 Health home">
+        <Link href="/" className="h4-subnav-brand" aria-label="4 Health home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={withBase("/4health/mark-light.svg")} alt="" width={30} height={30} />
           <span>

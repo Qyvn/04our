@@ -30,7 +30,7 @@ export default function LibraryPage() {
           <div className="empty-crate">
             <p>Your crate is empty.</p>
             <p className="muted-note">Buy a song or an EP (demo checkout), then come back anytime.</p>
-            <Link href="/#listen" className="btn btn-red btn-sm">
+            <Link href="/music#listen" className="btn btn-red btn-sm">
               Go to the music
             </Link>
           </div>

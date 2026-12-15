@@ -1,55 +1,18 @@
-import Image from "next/image";
-import Link from "next/link";
-import { Hero } from "@/components/Hero";
-import { ListenSection } from "@/components/ListenSection";
-import { VideosSection } from "@/components/VideosSection";
-import { MusicShop } from "@/components/MusicShop";
-import { SupportStrip } from "@/components/SupportStrip";
-import { MerchShelf } from "@/components/MerchShelf";
-import { ARTIST } from "@/lib/catalog";
-import { withBase } from "@/lib/paths";
+import type { Metadata } from "next";
+import HealthLayout from "./health/layout";
+import HealthHome from "./health/page";
 
+export const metadata: Metadata = {
+  title: "4 Health · Anele Ngubane Physio · 04OUR",
+  description:
+    "04OUR opens on 4 Health: physiotherapy education by Anele Ngubane. Switch to 4 Music for releases, videos, the shop and merch.",
+};
+
+/** The site now opens on 4 HEALTH. 4 MUSIC lives at /music and is one tap away in the header switch. */
 export default function HomePage() {
   return (
-    <>
-      <Hero />
-      <ListenSection />
-      <VideosSection />
-      <MusicShop />
-      <SupportStrip />
-      <MerchShelf />
-      <section className="band-ink health-strip-band" aria-labelledby="h4-strip">
-        <div className="wrap">
-          <Link href="/health" className="health-strip">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={withBase("/4health/mark-light.svg")} alt="" width={64} height={64} />
-            <span>
-              <small>Also from Anele · Physiotherapy</small>
-              <strong id="h4-strip">4 Health</strong>
-              <em>Physiotherapy education by Anele Ngubane: mobility, rehab and injury prevention.</em>
-            </span>
-            <b aria-hidden>→</b>
-          </Link>
-        </div>
-      </section>
-      <section id="about" className="band-ink">
-        <div className="wrap about-grid">
-          <div>
-            <p className="kicker">07 · About</p>
-            <h2 className="h-xl">{ARTIST.legalName}</h2>
-            <p className="lede">{ARTIST.about}</p>
-          </div>
-          <div className="about-photo">
-            <Image
-              src={withBase("/brand/04our-collage.jpg")}
-              alt="04OUR collage"
-              fill
-              className="object-cover"
-              sizes="(max-width: 900px) 100vw, 45vw"
-            />
-          </div>
-        </div>
-      </section>
-    </>
+    <HealthLayout>
+      <HealthHome />
+    </HealthLayout>
   );
 }
