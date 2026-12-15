@@ -23,17 +23,17 @@ export function Hero() {
           </h1>
           <p className="hero-tag">{ARTIST.tagline}</p>
           <div className="hero-actions">
-            <Link href="/#listen" className="btn btn-red">
+            <Link href="/music#listen" className="btn btn-red">
               Put a tape on
             </Link>
-            <Link href="/#videos" className="btn btn-line">
+            <Link href="/music#videos" className="btn btn-line">
               Watch
             </Link>
-            <Link href="/#shop" className="btn btn-line">
+            <Link href="/music#shop" className="btn btn-line">
               Shop music
             </Link>
           </div>
-          <Link href="/#listen" className="latest">
+          <Link href="/music#listen" className="latest">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={coverSrc(latest) ?? ""} alt="" width={72} height={72} />
             <span>

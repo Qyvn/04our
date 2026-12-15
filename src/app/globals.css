@@ -315,3 +315,11 @@ section[id] { scroll-margin-top: 62px; }
 .health-strip strong { font: 400 34px/1 var(--font-display), Impact, sans-serif; text-transform: uppercase; }
 .health-strip em { font-style: normal; color: var(--ash); font-size: 15px; }
 .health-strip b { margin-left: auto; font-size: 28px; flex: none; }
+
+/* 4 HEALTH / 4 MUSIC switch: always visible, mobile included */
+.mode-switch { display: flex; border: 2px solid var(--bone); flex-shrink: 0; }
+.mode-switch a { font: 700 11px/1 var(--font-mono), monospace; letter-spacing: .14em; text-transform: uppercase; padding: 9px 12px; text-decoration: none; color: var(--ash); white-space: nowrap; }
+.mode-switch a span { color: var(--signal); }
+.mode-switch a[aria-current="page"] { background: var(--bone); color: var(--ink, #0b0b0b); }
+.mode-switch a + a { border-left: 2px solid var(--bone); }
+@media (max-width: 380px) { .mode-switch a { padding: 8px 9px; letter-spacing: .08em; } }

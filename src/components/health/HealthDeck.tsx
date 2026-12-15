@@ -49,7 +49,7 @@ export function HealthDeck() {
           <button type="button" className="btn btn-red btn-sm" onClick={start} data-testid="h4-deck-play">
             ▶ Play preview
           </button>
-          <Link href="/#listen" className="btn btn-line btn-sm">
+          <Link href="/music#listen" className="btn btn-line btn-sm">
             Full deck
           </Link>
         </div>
