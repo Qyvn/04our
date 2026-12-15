@@ -17,7 +17,7 @@ const musicLinks = [
 export function SiteHeader() {
   const { state, ready } = usePurchasesContext();
   const count = ready ? state.tracks.length : 0;
-  const p = (usePathname() || "/").replace(/\/$/, "");
+  const p = (usePathname() || "/").replace(/\.html$/, "").replace(/\/$/, "");
   const onMusic = p.endsWith("/music") || p.endsWith("/library");
 
   return (
