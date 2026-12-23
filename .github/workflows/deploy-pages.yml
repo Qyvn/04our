@@ -33,7 +33,7 @@ jobs:
       - name: Build static export
         run: npm run build:pages
         env:
-          GITHUB_PAGES: "true"
+          GITHUB_PAGES: "false"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
